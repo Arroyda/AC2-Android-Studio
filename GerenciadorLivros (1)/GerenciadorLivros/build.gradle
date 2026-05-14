@@ -1,0 +1,19 @@
+// =====================================================================
+//  Projeto : Gerenciador de Livros (AC2 - Mobile)
+//  Arquivo : build.gradle (raiz)
+//
+//  Matriz de compatibilidade utilizada:
+//    - Gradle 8.4    (definido em gradle/wrapper/gradle-wrapper.properties)
+//    - AGP    8.1.4  (combinacao oficialmente suportada pelo Google)
+//    - google-services 4.4.0
+//
+//  Android Studio requerido: Flamingo (2022.2.1) ou mais novo
+// =====================================================================
+plugins {
+    id 'com.android.application' version '8.1.4' apply false
+    id 'com.google.gms.google-services' version '4.4.0' apply false
+}
+
+dependencies {
+    implementation(platform("com.google.firebase:firebase-bom:34.13.0"))
+}

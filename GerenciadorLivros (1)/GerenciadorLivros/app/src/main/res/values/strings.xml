@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gerenciador de Livros</string>
+
+    <!-- Generos disponiveis no cadastro -->
+    <string-array name="generos">
+        <item>Selecione...</item>
+        <item>Romance</item>
+        <item>Fantasia</item>
+        <item>Terror</item>
+        <item>Ficcao Cientifica</item>
+        <item>Biografia</item>
+        <item>Suspense</item>
+        <item>Drama</item>
+        <item>Aventura</item>
+        <item>Tecnico</item>
+    </string-array>
+
+    <!-- Generos no filtro - inclui a opcao Todos -->
+    <string-array name="generos_filtro">
+        <item>Todos</item>
+        <item>Romance</item>
+        <item>Fantasia</item>
+        <item>Terror</item>
+        <item>Ficcao Cientifica</item>
+        <item>Biografia</item>
+        <item>Suspense</item>
+        <item>Drama</item>
+        <item>Aventura</item>
+        <item>Tecnico</item>
+    </string-array>
+
+    <!-- Status de leitura -->
+    <string-array name="status_leitura">
+        <item>Selecione...</item>
+        <item>Quero ler</item>
+        <item>Lendo</item>
+        <item>Concluido</item>
+    </string-array>
+</resources>

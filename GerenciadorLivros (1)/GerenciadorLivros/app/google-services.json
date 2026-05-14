@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342432708100",
+    "project_id": "ac2firebase-bb375",
+    "storage_bucket": "ac2firebase-bb375.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342432708100:android:c3a98f92cde8d58a386751",
+        "android_client_info": {
+          "package_name": "com.example.ac2_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWsiTHwsDLxAjTejwSaUQOVWU3hULtVCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
